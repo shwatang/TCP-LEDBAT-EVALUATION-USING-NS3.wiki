@@ -16,3 +16,6 @@ WEEK 4: (September 30-October 5,2018)
 
 WEEK 5: (October 6-12,2018) 
 1. Reading LEDBAT code in NS3.
+
+WEEK 6: (October 13-19,2018)
+1. Consulted our guide Mohit Sir to clarify the doubts.
