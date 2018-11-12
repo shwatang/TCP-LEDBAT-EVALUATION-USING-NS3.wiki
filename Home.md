@@ -24,4 +24,4 @@ WEEK 6: (October 13-19,2018)
 WEEK 7: (October 20-26,2018)
 1. Run Ledbat over Dumbbell Topology.
 2. Extracted throughput and fairness Graphs in different situations.
-3. Started creating documentation.
+3. Documentation completed.
