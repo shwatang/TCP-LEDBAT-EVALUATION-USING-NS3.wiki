@@ -15,11 +15,13 @@ WEEK 4: (September 30-October 5,2018)
 1. Completed reading RFC 6817.
 
 WEEK 5: (October 6-12,2018) 
-1. Reading LEDBAT code in NS3.
+1. Read LEDBAT code in NS3.
 
 WEEK 6: (October 13-19,2018)
 1. Consulted our guide Mohit Sir to clarify the doubts.
 2. Tried editing already built topology code in NS3 to evaluate LEDBAT.
 
 WEEK 7: (October 20-26,2018)
-1. Used Dumbbell Topology in different conditions for testing throughput.
+1. Run Ledbat over Dumbbell Topology.
+2. Extracted throughput and fairness Graphs in different situations.
+3. Started creating documentation.
